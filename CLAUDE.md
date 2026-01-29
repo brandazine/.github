@@ -11,11 +11,22 @@ This is the **`.github` repository** for the `brandazine` organization. It is a 
 - **Reusable workflow templates** (for GitHub Actions)
 - **Issue and PR templates** (organization-wide defaults)
 
-## Directory Structure
+## Current Repository State
+
+The repository is in its initial setup phase with the following structure:
 
 ```
 .github/
-├── CLAUDE.md                    # This file - AI assistant guidelines
+└── CLAUDE.md                    # This file - AI assistant guidelines
+```
+
+## Target Directory Structure
+
+As the repository grows, it should follow this standard `.github` organization structure:
+
+```
+.github/
+├── CLAUDE.md                    # AI assistant guidelines (current)
 ├── profile/
 │   └── README.md               # Organization profile README (displays on org page)
 ├── ISSUE_TEMPLATE/
@@ -107,15 +118,31 @@ Files in this repository serve as **defaults** that apply across the organizatio
 
 ## File Reference
 
-| File | Purpose | Scope |
-|------|---------|-------|
-| `profile/README.md` | Organization landing page | Org page only |
-| `CONTRIBUTING.md` | Contribution guidelines | All repos (default) |
-| `CODE_OF_CONDUCT.md` | Community standards | All repos (default) |
-| `SECURITY.md` | Vulnerability reporting | All repos (default) |
-| `FUNDING.yml` | Sponsor button config | All repos (default) |
-| `ISSUE_TEMPLATE/*` | Issue creation forms | All repos (default) |
-| `workflow-templates/*` | Actions starter workflows | Available in Actions tab |
+| File | Purpose | Scope | Status |
+|------|---------|-------|--------|
+| `CLAUDE.md` | AI assistant guidelines | This repo | ✅ Exists |
+| `profile/README.md` | Organization landing page | Org page only | ⏳ Planned |
+| `CONTRIBUTING.md` | Contribution guidelines | All repos (default) | ⏳ Planned |
+| `CODE_OF_CONDUCT.md` | Community standards | All repos (default) | ⏳ Planned |
+| `SECURITY.md` | Vulnerability reporting | All repos (default) | ⏳ Planned |
+| `SUPPORT.md` | Support resources | All repos (default) | ⏳ Planned |
+| `FUNDING.yml` | Sponsor button config | All repos (default) | ⏳ Planned |
+| `ISSUE_TEMPLATE/*` | Issue creation forms | All repos (default) | ⏳ Planned |
+| `PULL_REQUEST_TEMPLATE/*` | PR templates | All repos (default) | ⏳ Planned |
+| `workflow-templates/*` | Actions starter workflows | Available in Actions tab | ⏳ Planned |
+
+## Recommended Setup Order
+
+When building out this repository, prioritize files in this order:
+
+1. **`profile/README.md`** - Creates the organization's public face on GitHub
+2. **`CONTRIBUTING.md`** - Essential for open source collaboration
+3. **`CODE_OF_CONDUCT.md`** - Sets community standards
+4. **`SECURITY.md`** - Critical for vulnerability reporting
+5. **`ISSUE_TEMPLATE/`** - Standardizes issue reporting across repos
+6. **`PULL_REQUEST_TEMPLATE/`** - Ensures consistent PR quality
+7. **`workflow-templates/`** - Provides reusable CI/CD patterns
+8. **`FUNDING.yml`** / **`SUPPORT.md`** - Additional community files
 
 ---
 
